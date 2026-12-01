@@ -367,7 +367,8 @@
   "2026-11-27": 0,
   "2026-11-28": 0,
   "2026-11-29": 0,
-  "2026-11-30": 0
+  "2026-11-30": 0,
+  "2026-12-01": 0
  },
  "contributions_all_time": 415,
  "contributions_this_year": 398,
@@ -413,7 +414,7 @@
    "forks": 34,
    "languages": [],
    "name": "windows-dev-guide",
-   "stars": 416,
+   "stars": 415,
    "url": "https://github.com/Vets-Who-Code/windows-dev-guide"
   },
   {
@@ -435,7 +436,7 @@
  ],
  "prs_merged": 1205,
  "repos_public": 57,
- "stars": 979,
+ "stars": 982,
  "streak_current": 0,
  "streak_longest": 12
 }
