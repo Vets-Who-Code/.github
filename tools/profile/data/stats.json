@@ -4,7 +4,6 @@
   "ai-era-job-kit",
   "hashflag-skills",
   "vets-who-code-app",
-  "vets-who-code-doc-templates",
   "vets-who-code.github.io",
   "vetswhocode-vs-code-theme"
  ],
@@ -370,7 +369,8 @@
   "2026-11-30": 0,
   "2026-12-01": 0,
   "2026-12-02": 1,
-  "2026-12-03": 0
+  "2026-12-03": 0,
+  "2026-12-04": 0
  },
  "contributions_all_time": 417,
  "contributions_this_year": 400,
@@ -438,7 +438,7 @@
  ],
  "prs_merged": 1207,
  "repos_public": 57,
- "stars": 986,
- "streak_current": 1,
+ "stars": 988,
+ "streak_current": 0,
  "streak_longest": 12
 }
