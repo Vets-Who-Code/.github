@@ -8,13 +8,6 @@
   "vetswhocode-vs-code-theme"
  ],
  "contributions": {
-  "2025-12-14": 0,
-  "2025-12-15": 0,
-  "2025-12-16": 0,
-  "2025-12-17": 1,
-  "2025-12-18": 1,
-  "2025-12-19": 0,
-  "2025-12-20": 0,
   "2025-12-21": 0,
   "2025-12-22": 0,
   "2025-12-23": 0,
@@ -371,19 +364,20 @@
   "2026-12-09": 0,
   "2026-12-10": 1,
   "2026-12-11": 0,
-  "2026-12-12": 0
+  "2026-12-12": 0,
+  "2026-12-13": 0
  },
- "contributions_all_time": 418,
+ "contributions_all_time": 416,
  "contributions_this_year": 401,
  "contributors": 87,
  "created_at": "2016-04-08T14:15:12Z",
- "forks": 290,
+ "forks": 293,
  "login": "Vets-Who-Code",
  "name": "#VetsWhoCode",
  "ops": [
   {
    "description": "The TypeScript/Next.js platform behind vetswhocode.io and the accelerator.",
-   "forks": 83,
+   "forks": 84,
    "languages": [
     "TypeScript",
     "CSS",
@@ -439,7 +433,7 @@
  ],
  "prs_merged": 1208,
  "repos_public": 57,
- "stars": 1083,
+ "stars": 1088,
  "streak_current": 0,
  "streak_longest": 12
 }
