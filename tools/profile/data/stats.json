@@ -3,6 +3,7 @@
   "Prework",
   "ai-era-job-kit",
   "hashflag-skills",
+  "prework-cli",
   "vets-who-code-app",
   "vets-who-code.github.io",
   "vetswhocode-vs-code-theme"
@@ -368,13 +369,14 @@
   "2026-12-13": 0,
   "2026-12-14": 0,
   "2026-12-15": 0,
-  "2026-12-16": 0
+  "2026-12-16": 3,
+  "2026-12-17": 0
  },
- "contributions_all_time": 416,
- "contributions_this_year": 401,
+ "contributions_all_time": 419,
+ "contributions_this_year": 404,
  "contributors": 87,
  "created_at": "2016-04-08T14:15:12Z",
- "forks": 295,
+ "forks": 296,
  "login": "Vets-Who-Code",
  "name": "#VetsWhoCode",
  "ops": [
@@ -435,8 +437,8 @@
   }
  ],
  "prs_merged": 1208,
- "repos_public": 57,
- "stars": 1100,
- "streak_current": 0,
+ "repos_public": 58,
+ "stars": 1101,
+ "streak_current": 1,
  "streak_longest": 12
 }
